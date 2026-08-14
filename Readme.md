@@ -46,8 +46,8 @@ This API strictly enforces Role-Based Access Control  with two primary roles:
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/omolaray968-debug/CLC-blog-post-backend.git
-   cd CLC-blog-post-backend
+   git clone https://github.com/omolaray968-debug/CLCblogpost.git
+   cd CLCblogpost
    ```
 
 2. Install dependencies
