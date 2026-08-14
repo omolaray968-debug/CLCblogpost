@@ -1,0 +1,31 @@
+{
+  "name": "clc-blog-post-backend",
+  "version": "1.0.0",
+  "description": "A role-based backend API for a church blogging platform designed specifically for the CLC community. This platform allows pastors and authorized team members (FOA) to publish and manage content, while the congregation can actively engage by reading, liking, and commenting on posts.",
+  "main": "prisma/src/config/src/server.js",
+  "scripts": {
+    "start": "node prisma/src/config/src/server.js",
+    "dev": "nodemon prisma/src/config/src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@prisma/client": "^7.8.0",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.6.2",
+    "multer": "^2.1.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "prisma": "^6.19.3"
+  }
+}
